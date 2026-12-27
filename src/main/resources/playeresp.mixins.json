@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.playeresp.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"EntityRendererMixin",
+		"MinecraftClientMixin",
+		"WorldRendererInvoker"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
